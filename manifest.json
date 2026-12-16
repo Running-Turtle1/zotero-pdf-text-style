@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "PDF Text Style",
+  "description": "Remember the last color and font size for Zotero PDF text annotations. 跨文献记住 PDF 文字批注的颜色和字号。",
+  "version": "1.1.1",
+  "author": "Running-Turtle1 (adapted from RuochenProGH)",
+  "applications": {
+    "zotero": {
+      "id": "pdf-text-style-zh@local.invalid",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.0.*",
+      "update_url": "https://github.com/Running-Turtle1/zotero-pdf-text-style/releases/latest/download/updates.json"
+    }
+  },
+  "homepage_url": "https://github.com/Running-Turtle1/zotero-pdf-text-style"
+}
