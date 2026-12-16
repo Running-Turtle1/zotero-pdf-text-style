@@ -1,0 +1,41 @@
+#ptsz-settings { --ptsz-color: #ff6666; --ptsz-size: 10pt; }
+#ptsz-settings .ptsz-controls {
+  display: grid; grid-template-columns: max-content minmax(7em, max-content);
+  gap: 12px 22px; align-items: center; margin: 10px 0 18px;
+}
+#ptsz-settings .ptsz-color-row { display: flex; gap: 12px; align-items: center; }
+#ptsz-settings select { width: 7em; }
+#ptsz-settings .ptsz-dot {
+  display: inline-block; width: 15px; height: 15px;
+  border: 1px solid #7776; border-radius: 50%; background-color: var(--ptsz-color);
+}
+#ptsz-settings .ptsz-example {
+  background: white; border: 1px solid #8885; border-radius: 7px;
+  padding: 18px; font-size: clamp(6pt, var(--ptsz-size), 36pt);
+  line-height: 1.4; color: var(--ptsz-color); overflow-wrap: anywhere;
+}
+#ptsz-settings .ptsz-caption { font-size: 0.92em; opacity: 0.78; margin: 7px 0 16px; }
+#ptsz-settings:has(#ptsz-color [value="#ff6666"]:checked) { --ptsz-color: #ff6666; }
+#ptsz-settings:has(#ptsz-color [value="#f19837"]:checked) { --ptsz-color: #f19837; }
+#ptsz-settings:has(#ptsz-color [value="#ffd400"]:checked) { --ptsz-color: #ffd400; }
+#ptsz-settings:has(#ptsz-color [value="#5fb236"]:checked) { --ptsz-color: #5fb236; }
+#ptsz-settings:has(#ptsz-color [value="#2ea8e5"]:checked) { --ptsz-color: #2ea8e5; }
+#ptsz-settings:has(#ptsz-color [value="#a28ae5"]:checked) { --ptsz-color: #a28ae5; }
+#ptsz-settings:has(#ptsz-color [value="#e56eee"]:checked) { --ptsz-color: #e56eee; }
+#ptsz-settings:has(#ptsz-color [value="#aaaaaa"]:checked) { --ptsz-color: #aaaaaa; }
+#ptsz-settings:has(#ptsz-color [value="#000000"]:checked) { --ptsz-color: #000000; }
+#ptsz-settings:has(#ptsz-size [value="6"]:checked) { --ptsz-size: 6pt; }
+#ptsz-settings:has(#ptsz-size [value="8"]:checked) { --ptsz-size: 8pt; }
+#ptsz-settings:has(#ptsz-size [value="10"]:checked) { --ptsz-size: 10pt; }
+#ptsz-settings:has(#ptsz-size [value="12"]:checked) { --ptsz-size: 12pt; }
+#ptsz-settings:has(#ptsz-size [value="14"]:checked) { --ptsz-size: 14pt; }
+#ptsz-settings:has(#ptsz-size [value="18"]:checked) { --ptsz-size: 18pt; }
+#ptsz-settings:has(#ptsz-size [value="24"]:checked) { --ptsz-size: 24pt; }
+#ptsz-settings:has(#ptsz-size [value="36"]:checked) { --ptsz-size: 36pt; }
+#ptsz-settings:has(#ptsz-size [value="48"]:checked) { --ptsz-size: 48pt; }
+#ptsz-settings:has(#ptsz-size [value="64"]:checked) { --ptsz-size: 64pt; }
+#ptsz-settings:has(#ptsz-size [value="72"]:checked) { --ptsz-size: 72pt; }
+#ptsz-settings:has(#ptsz-size [value="96"]:checked) { --ptsz-size: 96pt; }
+#ptsz-settings:has(#ptsz-size [value="144"]:checked) { --ptsz-size: 144pt; }
+#ptsz-settings:has(#ptsz-size [value="192"]:checked) { --ptsz-size: 192pt; }
+#ptsz-settings #ptsz-mode { width: 12em; }
