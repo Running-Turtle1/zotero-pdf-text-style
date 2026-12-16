@@ -1,0 +1,13 @@
+PDF Text Style · PDF 文字样式
+Maintained by Running-Turtle1
+https://github.com/Running-Turtle1/zotero-pdf-text-style
+
+Based on Zotero Text Defaults v1.1.1 by RuochenProGH (CC0 1.0).
+https://github.com/RuochenProGH/Zotero-Text-Defaults
+
+This independent adaptation adds color and size memory, support for changes
+made from the context menu of a single text annotation, and a Chinese
+preferences pane with a fixed-default mode. Distributed under CC0 1.0.
+
+Zotero is a trademark of the Corporation for Digital Scholarship.
+This project is independent of Zotero and the upstream plugin.
