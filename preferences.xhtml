@@ -1,0 +1,50 @@
+<vbox xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      xmlns:html="http://www.w3.org/1999/xhtml" id="ptsz-settings">
+  <groupbox>
+    <label><html:h2>PDF 添加文字</html:h2></label>
+    <html:p>选择「记住上次使用」后，换论文或重启 Zotero 都会沿用上次选择。</html:p>
+    <html:div class="ptsz-controls">
+      <html:label for="ptsz-mode">使用方式</html:label>
+      <html:select id="ptsz-mode" preference="extensions.zotero.pdfTextStyleZH.mode">
+        <html:option value="last">记住上次使用</html:option>
+        <html:option value="fixed">固定默认样式</html:option>
+      </html:select>
+      <html:label for="ptsz-color">文字颜色</html:label>
+      <html:div class="ptsz-color-row">
+        <html:select id="ptsz-color" preference="extensions.zotero.pdfTextStyleZH.color">
+          <html:option value="#ff6666">红色</html:option>
+          <html:option value="#f19837">橙色</html:option>
+          <html:option value="#ffd400">黄色</html:option>
+          <html:option value="#5fb236">绿色</html:option>
+          <html:option value="#2ea8e5">蓝色</html:option>
+          <html:option value="#a28ae5">紫色</html:option>
+          <html:option value="#e56eee">洋红</html:option>
+          <html:option value="#aaaaaa">灰色</html:option>
+          <html:option value="#000000">黑色</html:option>
+        </html:select>
+        <html:span class="ptsz-dot" aria-hidden="true"></html:span>
+      </html:div>
+      <html:label for="ptsz-size">字号</html:label>
+      <html:select id="ptsz-size" preference="extensions.zotero.pdfTextStyleZH.size">
+          <html:option value="6">6</html:option>
+          <html:option value="8">8</html:option>
+          <html:option value="10">10</html:option>
+          <html:option value="12">12</html:option>
+          <html:option value="14">14</html:option>
+          <html:option value="18">18</html:option>
+          <html:option value="24">24</html:option>
+          <html:option value="36">36</html:option>
+          <html:option value="48">48</html:option>
+          <html:option value="64">64</html:option>
+          <html:option value="72">72</html:option>
+          <html:option value="96">96</html:option>
+          <html:option value="144">144</html:option>
+          <html:option value="192">192</html:option>
+      </html:select>
+    </html:div>
+    <html:div class="ptsz-example" aria-label="样式示例">这段话值得再读一遍。</html:div>
+    <html:p class="ptsz-caption">预览仅供参考，实际大小随 PDF 缩放比例变化。</html:p>
+    <html:p>在工具栏调整文字样式，或在单个文字批注的右键菜单中修改颜色或字号，下一处新增文字会继承改动。</html:p>
+    <html:p>选择「固定默认样式」后，工具栏的临时调整仅在当前 PDF 生效，重新打开时恢复这里的设置。</html:p>
+  </groupbox>
+</vbox>
