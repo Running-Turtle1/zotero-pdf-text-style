@@ -1,6 +1,7 @@
 # PDF Text Style
 
 [![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/Running-Turtle1/zotero-pdf-text-style)
+[![GitHub downloads for the latest release](https://img.shields.io/github/downloads/Running-Turtle1/zotero-pdf-text-style/latest/total)](https://github.com/Running-Turtle1/zotero-pdf-text-style/releases/latest)
 
 **Keep your PDF text color and font size when you switch papers or restart Zotero.**
 
